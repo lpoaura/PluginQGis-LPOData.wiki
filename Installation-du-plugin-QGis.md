@@ -1,7 +1,9 @@
+Download : [startup.py](files/startup.py)
+
 # Rdv sur Github
 Pour installer le plugin QGis de la LPO AuRA, rdv tout d'abord sur la [page des releases du projet GitHub](https://github.com/lpoaura/PluginQgis-LPOData/releases). Cliquez sur la section <kbd>> Assets</kbd> de la dernière version disponible du plugin (la première de la liste) et téléchargez le ZIP du code source.
 
-github2.png
+[[images/github.png]]
 
 > :warning: En raison du numéro de version, le nom du dossier racine présent dans le ZIP contient normalement le caractère **.** qui n'est pas valide lors de l'installation (ex : _PluginQgis-LPOData-**0.1.0**_). Ouvrez votre ZIP et renommez le dossier source avec le nom **scripts_LPO** par exemple, comme expliqué dans les images suivantes.
 
