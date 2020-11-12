@@ -1,2 +1,28 @@
 # Rdv sur Github
 Pour installer le plugin QGis de la LPO AuRA, rdv tout d'abord sur la [page des releases du projet GitHub](https://github.com/lpoaura/PluginQgis-LPOData/releases). Cliquez sur la section <kbd>> Assets</kbd> de la dernière version disponible du plugin (la première de la liste) et téléchargez le ZIP du code source.
+
+github2.png
+
+> :warning: En raison du numéro de version, le nom du dossier racine présent dans le ZIP contient normalement le caractère **.** qui n'est pas valide lors de l'installation (ex : _PluginQgis-LPOData-**0.1.0**_). Ouvrez votre ZIP et renommez le dossier source avec le nom **scripts_LPO** par exemple, comme expliqué dans les images suivantes.
+
+renommer_zip1.png
+renommer_zip2.png
+
+# Rdv sur QGis
+Ouvrez à présent le **logiciel QGis (version 3.10)**. Dans l'onglet <kbd>Extension</kbd> > <kbd>Installer/Gérer les extensions...</kbd>, sélectionnez le menu <kbd>Installer depuis un ZIP</kbd>. A l'aide du bouton <kbd>...</kbd>, sélectionnez le ZIP que vous venez d'enregistrer sur votre ordinateur, puis cliquez sur <kbd>Installer le plugin</kbd>. Si un message d'avertissement apparaît, cliquez sur <kbd>Oui</kbd>.
+
+extensions.png
+
+En théorie, vous devriez voir apparaître un **nouvel icône** dans votre **Boîte à outils de traitements**, c'est celui de votre nouveau plugin : 
+
+emplacement_plugin.png
+
+Si ce n'est pas le cas, allez dans l'onglet <kbd>Extension</kbd> > <kbd>Installer/Gérer les extensions...</kbd> puis sur le menu <kbd>Installés</kbd> : assurez-vous que le plugin "Traitements de la LPO AuRA" est bien coché :white_check_mark: ! 
+
+> :tada: Votre plugin LPO AuRA est prêt !
+
+
+
+
+
+
