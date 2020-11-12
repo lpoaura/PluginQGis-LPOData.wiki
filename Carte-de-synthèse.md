@@ -1,4 +1,5 @@
 # Description de l'algorithme "Carte de synthèse"
+
 Cet algorithme vous permet, à partir des données d'observation enregistrées dans votre base de données métier, de générer une **carte de synthèse** (couche PostGIS de type polygones) par maille ou par commune (au choix) basée sur une **zone d'étude présente dans votre projet QGis** (couche de type polygones). **Pour chaque entité géographique**, la table attributaire de la nouvelle couche fournit les informations suivantes : 
 - Code de l'entité 
 - Surface (en km<sup>2</sup>) 
@@ -36,6 +37,7 @@ Vous pouvez ensuite modifier la **symbologie** de la couche comme bon vous sembl
 6. Le **nom de votre couche en sortie** : vous pouvez donner un nom à votre **couche PostGIS** correspondant à la carte de synthèse, qui sera **ajoutée à la légende de votre projet** une fois l'algorithme exécuté. Sa table attributaire sera également ouverte par défaut afin que vous visualisiez les résultats.
 
 7. Enfin, vous pouvez choisir d'**exporter cette couche de synthèse** sous différents formats (à l'aide des <kbd>...</kbd> ) : *ShapeFile*, *GeoPackage*, nouvelle table PostGIS, etc. Vous aurez dans ce cas <u>**deux couches ajoutées à la légende**</u> : la couche PostGIS et la couche exportée.
+
 > Cette dernière étape est **FACULTATIVE**, vous pouvez aussi `Ignorer la sortie` en ne touchant à rien.
 
 > :warning: La **couche exportée** est une couche **figée** qui n'est pas rafraîchie à chaque réouverture de QGis, contrairement à la couche PostGIS.
