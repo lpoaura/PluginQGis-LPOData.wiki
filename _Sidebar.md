@@ -1,5 +1,10 @@
-[Installer le plugin QGis](https://github.com/lpoaura/PluginQGis-LPOData/wiki/Installer-le-plugin-QGis)
-***
-[Exécuter un algorithme de traitement du plugin](https://github.com/lpoaura/PluginQGis-LPOData/wiki/Ex%C3%A9cuter-un-algorithme-de-traitement-du-plugin)
-***
-[Carte de synthèse](https://github.com/lpoaura/PluginQGis-LPOData/wiki/Carte-de-synth%C3%A8se)
+* [Installer le plugin QGis](https://github.com/lpoaura/PluginQGis-LPOData/wiki/Installer-le-plugin-QGis)
+* [Exécuter un algorithme de traitement du plugin](https://github.com/lpoaura/PluginQGis-LPOData/wiki/Ex%C3%A9cuter-un-algorithme-de-traitement-du-plugin)
+    * **Cartes**
+        1. [Carte de synthèse](https://github.com/lpoaura/PluginQGis-LPOData/wiki/Carte-de-synth%C3%A8se)
+    * **Données brutes**
+        1. Extraction de données d'observation
+    * **Tableaux**
+        1. État des connaissances
+        2. Tableau de synthèse par espèce
+        3. Tableau de synthèse par intervalle de temps
