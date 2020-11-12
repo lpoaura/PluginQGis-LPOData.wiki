@@ -36,7 +36,7 @@ Cet algorithme vous permet d'**extraire des données d'observation** contenues d
 
 ### Exemple de résultats en sortie
 
-[[images/res_extraction]]
+[[images/res_extraction.png]]
 
 
 
