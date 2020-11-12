@@ -6,7 +6,7 @@ Faites un clic droit sur [ce lien](files/startup.py), puis choisissez <kbd>Enreg
 > :information_source: Le dossier <kbd>AppData</kbd> est un dossier **caché**, il est possible que vous ayez besoin de l'afficher manuellement !
 
 # Rdv sur Github
-Pour installer le plugin QGis de la LPO AuRA, rdv tout d'abord sur la [page des releases du projet GitHub](https://github.com/lpoaura/PluginQgis-LPOData/releases). Cliquez sur la section <kbd>> Assets</kbd> de la dernière version disponible du plugin (la première de la liste) et téléchargez le ZIP du code source.
+Pour installer le plugin QGis de la LPO AuRA, rdv tout d'abord sur la [page des releases du projet GitHub](https://github.com/lpoaura/PluginQgis-LPOData/releases). Cliquez sur la section <kbd>> Assets</kbd> de la dernière version disponible du plugin (<kbd>Latest release</kbd> en vert) et téléchargez le ZIP du code source.
 
 [[images/github.png]]
 
