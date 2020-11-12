@@ -6,5 +6,5 @@
         1. [Extraction de données d'observation](https://github.com/lpoaura/PluginQGis-LPOData/wiki/Extraction-de-donn%C3%A9es-d'observation)
     * **Tableaux**
         1. [État des connaissances](https://github.com/lpoaura/PluginQGis-LPOData/wiki/%C3%89tat-des-connaissances)
-        2. Tableau de synthèse par espèce
+        2. [Tableau de synthèse par espèce](https://github.com/lpoaura/PluginQGis-LPOData/wiki/Tableau-de-synth%C3%A8se-par-esp%C3%A8ce)
         3. Tableau de synthèse par intervalle de temps
