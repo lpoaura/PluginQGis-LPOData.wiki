@@ -24,9 +24,9 @@ En théorie, vous devriez voir apparaître un **nouvel icône** dans votre **Bo�
 
 emplacement_plugin.png
 
-Si ce n'est pas le cas, allez dans l'onglet <kbd>Extension</kbd> > <kbd>Installer/Gérer les extensions...</kbd> puis sur le menu <kbd>Installés</kbd> : assurez-vous que le plugin "Traitements de la LPO AuRA" est bien coché :white_check_mark: ! 
+Si ce n'est pas le cas, allez dans l'onglet <kbd>Extension</kbd> > <kbd>Installer/Gérer les extensions...</kbd> puis sur le menu <kbd>Installés</kbd> : assurez-vous que le plugin "Traitements de la LPO" est bien coché :white_check_mark: ! 
 
-> :tada: Votre plugin LPO AuRA est prêt !
+> :tada: Votre plugin LPO est prêt !
 
 
 
