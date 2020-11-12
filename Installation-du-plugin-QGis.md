@@ -10,7 +10,7 @@ Pour installer le plugin QGis de la LPO AuRA, rdv tout d'abord sur la [page des 
 
 [[images/github.png]]
 
-> :warning: En raison du numéro de version, le nom du dossier racine présent dans le ZIP contient normalement le caractère **.** qui n'est pas valide lors de l'installation (ex : _PluginQgis-LPOData-**0.1.0**_). Ouvrez votre ZIP et renommez le dossier source avec le nom **scripts_LPO** par exemple, comme expliqué dans les images suivantes.
+> :warning: En raison du numéro de version, le nom du dossier racine présent dans le ZIP contient normalement le caractère **.** qui n'est pas valide lors de l'installation (ex : _PluginQgis-LPOData-**0.1.0**_). Ouvrez votre ZIP et renommez le dossier source avec le nom **PluginQgis-LPOData** par exemple, comme expliqué dans les images suivantes.
 
 renommer_zip1.png
 renommer_zip2.png
