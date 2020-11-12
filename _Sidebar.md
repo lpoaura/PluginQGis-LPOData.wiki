@@ -3,7 +3,7 @@
     * **Cartes**
         1. [Carte de synthèse](https://github.com/lpoaura/PluginQGis-LPOData/wiki/Carte-de-synth%C3%A8se)
     * **Données brutes**
-        1. Extraction de données d'observation
+        1. [Extraction de données d'observation](https://github.com/lpoaura/PluginQGis-LPOData/wiki/Extraction-de-donn%C3%A9es-d'observation)
     * **Tableaux**
         1. État des connaissances
         2. Tableau de synthèse par espèce
