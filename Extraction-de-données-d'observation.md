@@ -11,9 +11,13 @@ Cet algorithme vous permet d'**extraire des données d'observation** contenues d
 
 > :heavy_exclamation_mark: Ce plugin étant adapté à la **base de données LPO**, il est **impossible** de l'utiliser avec une autre connexion (vous obtiendrez un message d'erreur lors de l'exécution du traitement si vous ne sélectionnez pas cette connexion) !
 
+***
+
 2. La couche correspondant à votre **zone d'étude** : vous pouvez la sélectionner à l'aide d'une liste déroulante qui recense l'ensemble des couches de type polygones de votre projet QGis.
 
 > :bulb: Si vous souhaitez réaliser votre traitement seulement sur certaines entités de votre couche zone d'étude, vous pouvez opérer une **sélection de ces entités** avant d'effectuer le traitement. Une fois l'algorithme lancé, cochez la case <kbd>Entité(s) sélectionnée(s) uniquement</kbd> dans la fenêtre des paramètres.
+
+***
 
 - Les **filtres** de requêtage :
 3. <u>Filtre taxonomique</u> : vous pouvez **restreindre** l'analyse à certains **taxons** uniquement. Pour cela, sélectionnez le(s) groupe(s) taxonomique(s) qui vous intéresse(nt) dans la liste déroulante à choix multiples qui se trouve à votre disposition.
@@ -22,7 +26,11 @@ Cet algorithme vous permet d'**extraire des données d'observation** contenues d
 
 4. <u>Filtre temporel</u> : vous pouvez **restreindre** l'analyse à une certaine **période**. Vous pouvez sélectionner les `5 dernières années`, les `10 dernières années`, ou bien personnaliser entièrement votre filtre en sélectionnant `Date de début - Date de fin` et en définissant ainsi vous-même une période précise à l'aide de calendriers.
 
+***
+
 5. Le **nom de votre couche en sortie** : vous pouvez donner un nom à votre couche de données d'observation, qui sera **ajoutée à la légende de votre projet** une fois l'algorithme exécuté.
+
+***
 
 6. Enfin, vous pouvez choisir d'**exporter cette couche de données d'observation** sous différents formats (à l'aide des <kbd>...</kbd> ) : *ShapeFile*, *GeoPackage*, nouvelle table PostGIS, etc. Vous aurez dans ce cas <u>**deux couches ajoutées à la légende**</u> : la couche PostGIS et la couche exportée.
 
@@ -37,7 +45,3 @@ Cet algorithme vous permet d'**extraire des données d'observation** contenues d
 ### Exemple de résultats en sortie
 
 [[images/res_extraction.png]]
-
-
-
-
