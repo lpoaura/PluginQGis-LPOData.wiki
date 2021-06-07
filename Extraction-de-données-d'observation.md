@@ -42,6 +42,6 @@ Cet algorithme vous permet d'**extraire des données d'observation** contenues d
 [[images/options_boite_outils1.png]]
 [[images/options_boite_outils2.png]]
 
-### Exemple de résultats en sortie
+## Exemple de résultats en sortie
 
 [[images/res_extraction.png]]
