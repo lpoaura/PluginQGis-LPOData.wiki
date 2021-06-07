@@ -21,7 +21,7 @@ Pour installer le plugin QGis de la LPO AuRA, rdv tout d'abord sur la [page des 
 [[images/renommer_zip2.png]]
 
 # Rdv sur QGis
-Ouvrez à présent le **logiciel QGis (version 3.10)**. Dans l'onglet <kbd>Extension</kbd> > <kbd>Installer/Gérer les extensions...</kbd>, sélectionnez le menu <kbd>Installer depuis un ZIP</kbd>. A l'aide du bouton <kbd>...</kbd>, sélectionnez le ZIP que vous venez d'enregistrer sur votre ordinateur, puis cliquez sur <kbd>Installer le plugin</kbd>. Si un message d'avertissement apparaît, cliquez sur <kbd>Oui</kbd>.
+Ouvrez à présent le **logiciel QGis (version 3.16)**. Dans l'onglet <kbd>Extension</kbd> > <kbd>Installer/Gérer les extensions...</kbd>, sélectionnez le menu <kbd>Installer depuis un ZIP</kbd>. A l'aide du bouton <kbd>...</kbd>, sélectionnez le ZIP que vous venez d'enregistrer sur votre ordinateur, puis cliquez sur <kbd>Installer le plugin</kbd>. Si un message d'avertissement apparaît, cliquez sur <kbd>Oui</kbd>.
 
 [[images/extensions.png]]
 
