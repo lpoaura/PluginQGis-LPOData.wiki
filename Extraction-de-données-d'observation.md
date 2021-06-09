@@ -26,6 +26,8 @@ Cet algorithme vous permet d'**extraire des données d'observation** contenues d
 
 4. <u>Filtre temporel</u> : vous pouvez **restreindre** l'analyse à une certaine **période**. Vous pouvez sélectionner les `5 dernières années`, les `10 dernières années`, ou bien personnaliser entièrement votre filtre en sélectionnant `Date de début - Date de fin` et en définissant ainsi vous-même une période précise à l'aide de calendriers.
 
+> :warning: Ajouter des exemples de filtrages additionnels en SQL en précisant les champs et des exemples de syntaxe (et les reporter dans les autres parties du tuto).
+
 ***
 
 5. Le **nom de votre couche en sortie** : vous pouvez donner un nom à votre couche de données d'observation, qui sera **ajoutée à la légende de votre projet** une fois l'algorithme exécuté.
