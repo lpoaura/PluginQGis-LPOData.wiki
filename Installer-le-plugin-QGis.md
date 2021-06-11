@@ -1,5 +1,6 @@
 # Configurations préalables
-
+## Création de la connexion `PostGIS`
+Dans QGIS, créez une nouvelle connexion PostGIS et nommez-la `geonature_lpo`, en choisissant les paramètres d'identification adaptés à votre situation.
 ## Enregistrement du fichier `startup.py`
 Faites un clic droit sur [ce lien](files/startup.py), puis choisissez <kbd>Enregistrer la cible du lien sous...</kbd>. Enregistrez ensuite le fichier en question <kbd>startup.py</kbd> (**sans modifier son nom !**) à l'emplacement suivant de votre ordinateur : <kbd>C:\Users\VotreNomUtilisateur\AppData\Roaming\QGIS\QGIS3</kbd>
 
@@ -7,10 +8,7 @@ Faites un clic droit sur [ce lien](files/startup.py), puis choisissez <kbd>Enreg
 
 > :information_source: Le dossier <kbd>AppData</kbd> est un dossier **caché**, il est possible que vous ayez besoin de l'afficher manuellement !
 
-## Création de la connexion `PostGIS`
-Dans QGIS, créez une nouvelle connexion PostGIS et nommez-la `geonature_lpo`, en choisissant les paramètres d'identification adaptés à votre situation.
-
-# Rdv sur Github
+# Installation du plugin
 Pour installer le plugin QGis de la LPO AuRA, rdv tout d'abord sur la [page des releases du projet GitHub](https://github.com/lpoaura/PluginQgis-LPOData/releases). Cliquez sur la section <kbd>> Assets</kbd> de la dernière version disponible du plugin (<kbd>Latest release</kbd> en vert) et téléchargez le ZIP du code source.
 
 [[images/github.png]]
