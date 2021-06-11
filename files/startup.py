@@ -1,10 +1,16 @@
 from qgis.utils import iface
 
-from qgis.core import (Qgis, QgsVectorLayer, QgsSettings)
-from processing.tools import postgis
+from qgis.core import (Qgis, QgsVectorLayer, QgsSettings, QgsProviderRegistry, QgsDataSourceUri, QgsProviderConnectionException, QgsProcessingException)
+# from processing.tools import postgis
 
-uri = postgis.uri_from_name("gnlpoaura")
-# iface.messageBar().pushMessage("Connexion : {}".format(uri.connectionInfo()))
+# uri = postgis.uri_from_name("geonature_lpo")
+try:
+    postgres_metadata = QgsProviderRegistry.instance().providerMetadata('postgres')
+    connection = postgres_metadata.createConnection("geonature_lpo")
+except QgsProviderConnectionException:
+    raise QgsProcessingException(self.tr('Could not retrieve connection details for {}').format(connection))
+uri = QgsDataSourceUri(connection.uri())
+#iface.messageBar().pushMessage("Connexion : {}".format(uri.connectionInfo()))
 
 # # Areas_types list
 # areas_types_query = """SELECT id_type, type_name FROM ref_geo.bib_areas_types"""
@@ -98,7 +104,3 @@ db_variables.setValue("ordre", ordre)
 db_variables.setValue("famille", famille)
 db_variables.setValue("group1_inpn", group1_inpn)
 db_variables.setValue("group2_inpn", group2_inpn)
-
-
-
-
