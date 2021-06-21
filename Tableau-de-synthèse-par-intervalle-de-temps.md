@@ -56,6 +56,8 @@ Cet algorithme vous permet, à partir des données d'observation enregistrées d
 
 > :bulb: D'autres filtres taxonomiques (règnes, phylum, classes, ordres, familles, groupes 1 INPN, groupes 2 INPN) sont disponibles dans les `Paramètres avancés` (plus bas, juste avant l'enregistrement des résultats).
 
+> :bulb: Les "groupes taxonomiques" correspondent aux groupes présents sur VisioNature, tandis que les "groupes 1 INPN" et "groupes 2 INPN" sont rattachés au référentiel taxref.
+
 ***
 
 9. Le **nom de votre couche en sortie** : la table attributaire de cette **couche PostGIS** (non spatiale) en sortie correspond au **tableau des résultats** attendu. La couche sera **ajoutée à la légende de votre projet** une fois l'algorithme exécuté. Sa table attributaire sera également ouverte par défaut afin que vous visualisiez les résultats. 
