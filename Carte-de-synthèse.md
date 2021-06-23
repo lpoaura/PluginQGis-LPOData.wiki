@@ -48,6 +48,10 @@ Vous pouvez ensuite modifier la **symbologie** de la couche comme bon vous sembl
 
 ***
 
+📢 Il vous est possible d'appliquer des **filtres personnalisés** en ajoutant des **clauses "where" en langage SQL** dans les `Paramètres avancés`. Pour retrouver les exemples possibles, rdv sur [cette page](https://github.com/lpoaura/PluginQGis-LPOData/wiki/Filtres-personnalis%C3%A9s-en-langage-SQL) !
+
+***
+
 7. Enfin, vous pouvez choisir d'**exporter cette couche de synthèse** sous différents formats (à l'aide des <kbd>...</kbd> ) : *ShapeFile*, *GeoPackage*, nouvelle table PostGIS, etc. Vous aurez dans ce cas <u>**deux couches ajoutées à la légende**</u> : la couche PostGIS et la couche exportée.
 
 > Cette dernière étape est **FACULTATIVE**, vous pouvez aussi `Ignorer la sortie` en ne touchant à rien.
