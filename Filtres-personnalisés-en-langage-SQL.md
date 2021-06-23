@@ -1,6 +1,6 @@
 # Filtres personnalisés en langage SQL
 
-📢 Pour chaque traitement, il vous est possible de **filtrer de manière personnalisées** les données traitées, en ajoutant des **clauses "where" en langage SQL** dans les `Paramètres avancés`. Vous trouverez ci-dessous les exemples possibles.
+📢 Pour chaque traitement, il vous est possible de **filtrer de manière personnalisée** les données traitées, en ajoutant des **clauses "where" en langage SQL** dans les `Paramètres avancés`. Vous trouverez ci-dessous les exemples possibles.
 
 ## Filtres classiques
 
