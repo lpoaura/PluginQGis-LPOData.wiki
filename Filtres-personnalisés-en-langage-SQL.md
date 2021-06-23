@@ -27,5 +27,5 @@
 - Rechercher un mot ou une expression dans les **commentaires** : `and commentaires like '%mangeoire%'`
 - Filtrer sur le **comportement** : 
   - Rechercher un comportement particulier : `and comportement @> '{"Se nourrit"}'`
-  - Rechercher plusieurs comportements **simultanés** : `and comportement @> '{"Se nourrit", "Se déplace"}'`
+  - Rechercher plusieurs comportements <u>simultanés</u> : `and comportement @> '{"Se nourrit", "Se déplace"}'`
   - Rechercher plusieurs comportements pas forcément simultanés : `and (comportement @> '{"Se nourrit"}' or comportement @> '{"Se déplace"}')`
