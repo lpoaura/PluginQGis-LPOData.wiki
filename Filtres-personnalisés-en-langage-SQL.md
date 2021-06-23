@@ -6,7 +6,7 @@
 
 |Filtrer sur...|Un seul critère|Plusieurs critères|
 |-|-|-|
-|id VisioNature|`and source_id_sp = 386`|`and source_id_sp in (386, 394, 370)`|
+|id espèce VisioNature|`and source_id_sp = 386`|`and source_id_sp in (386, 394, 370)`|
 |cd_nom|`and taxref_cdnom = 4001`|`and taxref_cdnom in (4001, 4035, 3764)`|
 |Nom vernaculaire|`and nom_vern = 'Rougegorge familier'`|`and nom_vern in ('Rougegorge familier', 'Rougequeue noir', 'Mésange charbonnière')`|
 |Nom scientifique|`and nom_sci = 'Erithacus rubecula'`|`and nom_vern in ('Erithacus rubecula', 'Phoenicurus ochruros', 'Parus major')`|
