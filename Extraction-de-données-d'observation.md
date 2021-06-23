@@ -34,24 +34,7 @@ Cet algorithme vous permet d'**extraire des données d'observation** contenues d
 
 ***
 
-📢 Il vous est possible d'appliquer des **filtres personnalisés** en ajoutant des **clauses "where" en langage SQL** dans les `Paramètres avancés`. Voici quelques exemples : 
-- Filtrer sur l'id VisioNature : `and source_id_sp = 386` ou `and source_id_sp in (386, 394, 370)`
-- Filtrer sur le cd_nom : `and taxref_cdnom = 4001` ou `and taxref_cdnom in (4001, 4035, 3764)`
-- Filtrer sur le nom vernaculaire : `and nom_vern = 'Rougegorge familier'` ou `and nom_vern in ('Rougegorge familier', 'Rougequeue noir', 'Mésange charbonnière')`
-- Filtrer sur le nom scientifique : `and nom_sci = 'Erithacus rubecula'` ou `and nom_vern in ('Erithacus rubecula', 'Phoenicurus ochruros', 'Parus major')`
-- Filtrer sur l'observateur : `and observateur = 'NOM Prénom'` ou `and observateur in ('NOM Prénom', 'NOM Prénom', 'NOM Prénom')`
-- Filtrer sur le code de nidification : `and oiso_code_nidif = 1` ou `and oiso_code_nidif in (1, 2, 3)`
-- Filtrer sur le statut nicheur : `and oiso_statut_nidif = 'Nicheur certain'` ou `and oiso_statut_nidif in ('Nicheur certain', 'Nicheur probable', 'Nicheur possible')`
-- Filtrer sur l'altitude : `and altitude >= 1000 and altitude < 2000` ou `and (altitude <= 1000 or altitude > 2000)`
-- Filtrer sur la mortalité : `and mortalite = true` ou `and mortalite = false`
-- Filtrer sur la cause de mortalité : `and mortalite_cause = 'ROAD_VEHICLE'` ou `and mortalite_cause in ('ROAD_VEHICLE', 'HUNTING')`
-- Filtrer sur le code étude : `and code_etude = 'EPOC'` ou `and code_etude in ('EPOC', 'EPOC-ODF')`
-- Rechercher un mot ou une expression dans les commentaires : `and commentaires like '%mangeoire%'`
-- Filtrer sur le comportement : 
-  - Rechercher un comportement particulier : `and comportement @> '{"Se nourrit"}'`
-  - Rechercher plusieurs comportements **simultanés** : `and comportement @> '{"Se nourrit", "Se déplace"}'`
-  - Rechercher plusieurs comportements pas forcément simultanés : `and (comportement @> '{"Se nourrit"}' or comportement @> '{"Se déplace"}')`
-
+📢 Il vous est possible d'appliquer des **filtres personnalisés** en ajoutant des **clauses "where" en langage SQL** dans les `Paramètres avancés`. Pour retrouver les exemples possibles, rdv sur [cette page](https://github.com/lpoaura/PluginQGis-LPOData/wiki/Filtres-personnalis%C3%A9s-en-langage-SQL) !
 
 ***
 
