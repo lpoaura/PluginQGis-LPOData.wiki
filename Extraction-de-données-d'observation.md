@@ -49,7 +49,7 @@ Cet algorithme vous permet d'**extraire des données d'observation** contenues d
 - Filtrer sur le comportement : 
   - Rechercher un comportement particulier : `and comportement @> '{"Se nourrit"}'`
   - Rechercher plusieurs comportements **simultanés** : `and comportement @> '{"Se nourrit", "Se déplace"}'`
-  - Rechercher plusieurs comportements pas forcément simultanés : `and ('Se nourrit' = ANY(comportement) or 'Se déplace' = ANY(comportement))`
+  - Rechercher plusieurs comportements pas forcément simultanés : `and (comportement @> '{"Se nourrit"}' or comportement @> '{"Se déplace"}')`
 
 ***
 
