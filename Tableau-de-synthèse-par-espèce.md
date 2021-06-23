@@ -58,6 +58,10 @@ Cet algorithme vous permet, à partir des données d'observation enregistrées d
  
 > :bulb: Enfin, vous pouvez choisir d'**enregistrer les résultats (contenu du tableau) dans la base de données** en cochant la case <kbd>Enregistrer les données en sortie dans une nouvelle table PostgreSQL</kbd>. La nouvelle table créée sera disponible dans votre <u>schéma par défaut</u> et aura pour nom celui que vous avez mentionné pour le paramètre précédent (sans majuscules ni espaces ni caractères spéciaux).
 
+***
+
+📢 Il vous est possible d'appliquer des **filtres personnalisés** en ajoutant des **clauses "where" en langage SQL** dans les `Paramètres avancés`. Pour retrouver les exemples possibles, rdv sur [cette page](https://github.com/lpoaura/PluginQGis-LPOData/wiki/Filtres-personnalis%C3%A9s-en-langage-SQL) !
+
 ## Exemple de résultats en sortie
 
 [[images/res_tableau_synthese.png]]
