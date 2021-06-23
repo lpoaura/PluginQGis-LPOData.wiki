@@ -68,6 +68,10 @@ Cet état des connaissances correspond en fait à un **tableau**, qui, **pour ch
 
 ***
 
+📢 Il vous est possible d'appliquer des **filtres personnalisés** en ajoutant des **clauses "where" en langage SQL** dans les `Paramètres avancés`. Pour retrouver les exemples possibles, rdv sur [cette page](https://github.com/lpoaura/PluginQGis-LPOData/wiki/Filtres-personnalis%C3%A9s-en-langage-SQL) !
+
+***
+
 8. Enfin, vous pouvez choisir un **emplacement** pour enregistrer l'histogramme sur votre ordinateur (format image). 
 
 > :warning: Cette dernière étape est **FACULTATIVE** : elle ne doit être complétée <u>**que si**</u> vous avez sélectionné un type d'histogramme !
