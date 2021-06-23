@@ -45,11 +45,13 @@ Cet algorithme vous permet d'**extraire des données d'observation** contenues d
 - Filtrer sur l'altitude : `and altitude >= 1000 and altitude < 2000` ou `and (altitude <= 1000 or altitude > 2000)`
 - Filtrer sur la mortalité : `and mortalite = true` ou `and mortalite = false`
 - Filtrer sur la cause de mortalité : `and mortalite_cause = 'ROAD_VEHICLE'` ou `and mortalite_cause in ('ROAD_VEHICLE', 'HUNTING')`
+- Filtrer sur le code étude : `and code_etude = 'EPOC'` ou `and code_etude in ('EPOC', 'EPOC-ODF')`
 - Rechercher un mot ou une expression dans les commentaires : `and commentaires like '%mangeoire%'`
 - Filtrer sur le comportement : 
   - Rechercher un comportement particulier : `and comportement @> '{"Se nourrit"}'`
   - Rechercher plusieurs comportements **simultanés** : `and comportement @> '{"Se nourrit", "Se déplace"}'`
   - Rechercher plusieurs comportements pas forcément simultanés : `and (comportement @> '{"Se nourrit"}' or comportement @> '{"Se déplace"}')`
+
 
 ***
 
