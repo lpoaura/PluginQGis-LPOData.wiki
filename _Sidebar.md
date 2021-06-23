@@ -8,3 +8,4 @@
         * [État des connaissances](https://github.com/lpoaura/PluginQGis-LPOData/wiki/%C3%89tat-des-connaissances)
         * [Tableau de synthèse par espèce](https://github.com/lpoaura/PluginQGis-LPOData/wiki/Tableau-de-synth%C3%A8se-par-esp%C3%A8ce)
         * [Tableau de synthèse par intervalle de temps](https://github.com/lpoaura/PluginQGis-LPOData/wiki/Tableau-de-synth%C3%A8se-par-intervalle-de-temps)
+3. [**[Bonus]** Filtres personnalisés en langage SQL](https://github.com/lpoaura/PluginQGis-LPOData/wiki/Filtres-personnalis%C3%A9s-en-langage-SQL)
