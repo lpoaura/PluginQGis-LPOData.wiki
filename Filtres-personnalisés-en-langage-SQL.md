@@ -12,7 +12,7 @@
 |Nom scientifique|`and t.lb_nom ilike 'erithacus rubecula'`|`and t.lb_nom in ('Erithacus rubecula', 'Phoenicurus ochruros', 'Parus major')`|
 |Observateur|`and observateur = 'NOM Prénom'`|`and observateur in ('NOM Prénom', 'NOM Prénom', 'NOM Prénom')`|
 |Code de nidification|`and oiso_code_nidif = 1`|`and oiso_code_nidif in (1, 2, 3)`|
-|Statut nicheur|`and statut_repro = 'Nicheur certain'`|`and ostatut_repro in ('Nicheur certain', 'Nicheur probable', 'Nicheur possible')`|
+|Statut nicheur|`and statut_repro = 'Nicheur certain'`|`and ostatut_repro in ('Certain', 'Probable', 'Possible')`|
 |Cause de mortalité|`and mortalite_cause = 'ROAD_VEHICLE'`|`and mortalite_cause in ('ROAD_VEHICLE', 'HUNTING')`|
 |Code étude|`and code_etude = 'EPOC'`|`and code_etude in ('EPOC', 'EPOC-ODF')`|
 
