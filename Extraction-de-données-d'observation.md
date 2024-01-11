@@ -1,6 +1,7 @@
 # Description de l'algorithme "Extraction de données d'observation"
 
 Cet algorithme vous permet d'**extraire des données d'observation** contenues dans votre base de données métier (couche PostGIS de type points) à partir d'une **zone d'étude présente dans votre projet QGis** (couche de type polygones). 
+Toutes les données sont inclues dans l'extraction qu'elles soient valides ou non.
 
 ## Paramètres en entrée
 
