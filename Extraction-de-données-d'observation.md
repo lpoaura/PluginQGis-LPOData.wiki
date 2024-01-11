@@ -49,6 +49,8 @@ Cet algorithme vous permet d'**extraire des données d'observation** contenues d
 [[images/options_boite_outils1.png]]
 [[images/options_boite_outils2.png]]
 
+Les codes atlas visibles dans les données brutes sont les codes "Biolovision" et non les codes utilisés classiquement sur Faune-France. Le libellé est correct mais le chiffre diffère des chiffres vus habituellement. Le tableau suivant les présente https://wiki.biolovision.net/Correspondance_codes_atlas.
+
 ## Exemple de résultats en sortie
 
 [[images/res_extraction.png]]
