@@ -4,6 +4,9 @@
 
 ## Filtres classiques
 
+> [!WARNING]  
+> Pour la LPO AuRA, le `and` en début de requête n'est plus à mentionner.
+
 |Filtrer sur...|Un seul critère|Plusieurs critères|
 |-|-|-|
 |id espèce VisioNature|`and source_id_sp = 386`|`and source_id_sp in (386, 394, 370)`|
