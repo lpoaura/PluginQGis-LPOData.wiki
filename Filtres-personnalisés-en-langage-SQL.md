@@ -4,7 +4,7 @@
 
 ## Filtres classiques
 
-> [!WARNING]  
+> [!IMPORTANT]  
 > Pour la LPO AuRA, le `and` en début de requête n'est plus à mentionner.
 
 |Filtrer sur...|Un seul critère|Plusieurs critères|
