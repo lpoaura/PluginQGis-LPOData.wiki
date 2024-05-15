@@ -52,6 +52,31 @@ Toutes les données sont inclues dans l'extraction qu'elles soient valides ou no
 
 Les codes atlas visibles dans les données brutes sont les codes "Biolovision" et non les codes utilisés classiquement sur Faune-France. Le libellé est correct mais le chiffre diffère des chiffres vus habituellement. Le tableau suivant les présente https://wiki.biolovision.net/Correspondance_codes_atlas.
 
+Si vous souhaitez transformer les codes Biolovisionen en codes EBCC le plus simple est d'enregistrer les données puis d'aller dans la calculatrice de champs est de créer un nouveau champs à partir de cette formule : 
+`if("oiso_code_nidif" =0,NULL,
+if("oiso_code_nidif" =1,NULL,
+if("oiso_code_nidif" =2,1,
+if("oiso_code_nidif" =3,2,
+if("oiso_code_nidif" =4,3,
+if("oiso_code_nidif" =5,4,
+if("oiso_code_nidif" =6,5,
+if("oiso_code_nidif" =7,6,
+if("oiso_code_nidif" =8,7,
+if("oiso_code_nidif" =9,8,
+if("oiso_code_nidif" =10,9,
+if("oiso_code_nidif" =11,10,
+if("oiso_code_nidif" =12,11,
+if("oiso_code_nidif" =13,12,
+if("oiso_code_nidif" =14,13,
+if("oiso_code_nidif" =15,14,
+if("oiso_code_nidif" =16,14,
+if("oiso_code_nidif" = 17,11,
+if("oiso_code_nidif" =18,15,
+if("oiso_code_nidif" =19,16,
+if("oiso_code_nidif" =100,99,
+"oiso_code_nidif")))))))))))))))))))))`
+
+
 ## Exemple de résultats en sortie
 
 [[images/res_extraction.png]]
